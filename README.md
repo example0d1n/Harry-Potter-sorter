@@ -1,0 +1,1 @@
+I created this while using a Codedex Python course. I learned how to combine user input with control loops! The actual code is under the title hat sorter.py. I created this project on an external IDE called "PyCharm", and this was my first time linking it to GitHub from that platform. If there are any issues accessing the code, dm me on Slack: 
